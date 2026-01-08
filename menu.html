@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú | FastFood Elite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="menu-page">
+    <header>
+        <div class="logo">FAST<span>FOOD</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="menu.html" class="active">Menú</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" id="cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <div id="toast" class="toast">✨ ¡Añadido al pedido!</div>
+
+    <main class="menu-container">
+        <h1 style="text-align: center; font-size: 3rem; margin-bottom: 50px;" data-aos="fade-down">Nuestra Carta</h1>
+
+        <h3 class="category-label"><i class="fas fa-burger"></i> Hamburguesas</h3>
+        <div class="menu-grid">
+            <div class="card" data-aos="fade-up">
+                <img src="images/img-1.jpg" alt="Mega Elite">
+                <div class="card-info">
+                    <h4>Mega Elite Burger</h4>
+                    <p>Carne Angus, cheddar y bacon.</p>
+                    <span class="price">$12.99</span>
+                    <button class="add-to-cart" data-name="Mega Elite Burger" data-price="12.99">Agregar</button>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="category-label"><i class="fas fa-fries"></i> Complementos</h3>
+        <div class="menu-grid">
+            <div class="card" data-aos="fade-up">
+                <img src="images/papas.jpg" alt="Papas">
+                <div class="card-info">
+                    <h4>Papas Fritas</h4>
+                    <p>Elige tu tamaño ideal.</p>
+                    <select class="product-select">
+                        <option value="3.00">Pequeñas - $3.00</option>
+                        <option value="5.00">Grandes - $5.00</option>
+                    </select>
+                    <button class="add-to-cart-select">Agregar Papas</button>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="category-label"><i class="fas fa-glass-water"></i> Bebidas</h3>
+        <div class="menu-grid">
+            <div class="card" data-aos="fade-up">
+                <img src="images/refresco.jpg" alt="Refresco">
+                <div class="card-info">
+                    <h4>Refresco Frío</h4>
+                    <p>Lata 355ml variada.</p>
+                    <span class="price">$2.50</span>
+                    <button class="add-to-cart" data-name="Refresco" data-price="2.50">Agregar</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+<div id="cart-modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 style="margin-bottom:20px; text-align:center;">Tu <span class="text-primary">Pedido</span></h2>
+        
+        <div id="cart-items" style="max-height: 400px; overflow-y: auto; padding-right: 5px;">
+            </div>
+
+        <div class="total-display" style="border-top:1px solid #333; padding-top:15px; margin-top:15px;">
+            <p style="font-size: 1.6rem; font-weight: 800; display:flex; justify-content:space-between;">
+                Total: <span>$<span id="cart-total">0.00</span></span>
+            </p>
+        </div>
+        <button class="btn-checkout" onclick="checkout()" style="width:100%; margin-top:20px;">
+            <i class="fab fa-whatsapp"></i> PEDIR POR WHATSAPP
+        </button>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    <script src="script.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>

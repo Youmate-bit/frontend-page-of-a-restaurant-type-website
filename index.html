@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FastFood Elite | Sabor Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">FAST<span>FOOD</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="menu.html">Menú</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-home">
+        <div class="hero-bg-zoom"></div>
+        <div class="hero-content-container">
+            <div class="hero-text" data-aos="fade-right">
+                <h1>Sabor <span class="text-primary">Elite</span><br>En cada Bocado</h1>
+                <p>La experiencia gourmet que estabas buscando.</p>
+                <a href="menu.html" class="btn-main">Ver Menú</a>
+            </div>
+            <div class="hero-image" data-aos="zoom-in">
+                <img src="images/info.jpg" alt="Hamburguesa" class="blurred-edge-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre-nosotros" style="padding:100px 8%; background: #080808;">
+        <div style="display:flex; align-items:center; gap:60px; flex-wrap:wrap;">
+            <div style="flex:1; min-width:300px;" data-aos="fade-right">
+                <h2 class="text-primary" style="font-size:2.5rem; margin-bottom:20px;">Nuestra Historia</h2>
+                <p>Nacimos con la idea de que la comida rápida no tiene por qué ser comida simple. En FastFood Elite, combinamos la rapidez que necesitas con el sabor premium que te mereces.</p>
+            </div>
+            <div style="flex:1; min-width:300px;" data-aos="fade-left" class="about-img">
+                <img src="images/img-1.jpg" alt="Local" style="width:100%; border-radius:20px; border:2px solid var(--primary);">
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="main-footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Contacto</h3>
+                <p><i class="fab fa-whatsapp"></i> +1 987 654 321</p>
+                <p><i class="fas fa-envelope"></i> pedidos@fastfoodelite.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Ciudad</p>
+            </div>
+            <div class="footer-socials">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FastFood Elite - Sabor que Impresiona</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>
